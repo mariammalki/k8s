@@ -1,0 +1,24 @@
+{
+    "apiVersion": "v1",
+    "kind": "Namespace",
+    "metadata": {
+        "annotations": {
+            "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"Namespace\",\"metadata\":{\"annotations\":{},\"name\":\"flask-app\"}}\n"
+        },
+        "creationTimestamp": "2025-11-26T21:58:29Z",
+        "labels": {
+            "kubernetes.io/metadata.name": "flask-app"
+        },
+        "name": "flask-app",
+        "resourceVersion": "37571",
+        "uid": "d42181d5-889c-47a0-8643-04235fde9a8c"
+    },
+    "spec": {
+        "finalizers": [
+            "kubernetes"
+        ]
+    },
+    "status": {
+        "phase": "Active"
+    }
+}
